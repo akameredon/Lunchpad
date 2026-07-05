@@ -1,0 +1,6 @@
+{
+  "name": "Launchpad",
+  "description": "A voice-first platform for low-capital Nigerian women to pick a validated business idea and generate physically producible visual branding and custom die-cut sticker mockups.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
